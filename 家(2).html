@@ -25,7 +25,7 @@
 #picture.sticky{
 position: -webkit-sticky;
 position: fixed;
-display: flex;
+display: none;
 top: 25%;
 left: 15%;
 bottom: 25%;
@@ -353,11 +353,11 @@ button {
   <div class="slideshow-container" style="border-radius: 20%;">
   <!-- Full-width images with number and caption text -->
   <div class="mySlides fade">
-  <img id="radius" onclick="location.href='https://tenor.com/i5SoBba75af.gif'" title="MERRY CHRISTMAS!" width="210.3px" height="168.3px" src="Picsart_26-11-19_10-25-32-308.png"/>   
+  <img id="radius" onclick="location.href=''" title="" width="px" height="px" src=""/>   
   </div>   
   </div>
   <div class="mySlides fade">
-  <img id="radius" onclick="location.href='https://media.giphy.com/media/QtAEgzqQ4R4kxzogcX/giphy.gif'" title="MERRY CHRISTMAS!" width="240px" height="180px" src="merrychristmas.gif"/>   
+  <img id="radius" onclick="location.href=''" title="" width="px" height="px" src=""/>   
   </div>
   <!-- The dots/circles -->
   <div style="text-align:center">
@@ -409,8 +409,15 @@ button {
                     aria-label="Close slideshow">
                 &times;
             </button>
-
             <!-- STICKER 1 -->
+            <div class="slide active" style="display: none;">
+                <img
+                    src=""
+                    alt="show sticker"
+                    onclick="location.href=''" >
+                <div class="caption">""</div>
+            </div>
+            <!-- STICKER 2 -->
             <div class="slide active">
                 <img
                     src="Picsart_26-11-19_10-25-32-308.png"
@@ -418,7 +425,7 @@ button {
                     onclick="location.href='https://tenor.com/i5SoBba75af.gif'" >
                 <div class="caption">"MERRY CHRISTMAS!"</div>
             </div>
-            <!-- STICKER 2 -->
+            <!-- STICKER 3 -->
             <div class="slide active">
                 <img
                     src="Stick6.png"
@@ -427,7 +434,7 @@ button {
                 <div class="caption">"你说什么？"</div>
             </div>
 
-            <!-- STICKER 3 -->
+            <!-- STICKER 4 -->
             <div class="slide">
                 <img
                     src="Stick1.png"
@@ -436,7 +443,7 @@ button {
                 <div class="caption">一切都好。</div>
             </div>
 
-            <!-- STICKER 4 -->
+            <!-- STICKER 5 -->
             <div class="slide">
                 <img
                     src="Stick5.png"
